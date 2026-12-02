@@ -1,0 +1,275 @@
+{
+  "_meta": {
+    "skill_revision": "2026-11-30-c",
+    "grille": "v3",
+    "effectif": 47,
+    "source": "regions-asie.md"
+  },
+  "regions": [
+    {
+      "nom": "Caucase et Asie centrale",
+      "pays": [
+        {
+          "nom": "Arménie",
+          "iso2": "AM",
+          "iso3": "arm"
+        },
+        {
+          "nom": "Azerbaïdjan",
+          "iso2": "AZ",
+          "iso3": "aze"
+        },
+        {
+          "nom": "Géorgie",
+          "iso2": "GE",
+          "iso3": "geo"
+        },
+        {
+          "nom": "Kazakhstan",
+          "iso2": "KZ",
+          "iso3": "kaz"
+        },
+        {
+          "nom": "Kirghizistan",
+          "iso2": "KG",
+          "iso3": "kgz"
+        },
+        {
+          "nom": "Ouzbékistan",
+          "iso2": "UZ",
+          "iso3": "uzb"
+        },
+        {
+          "nom": "Tadjikistan",
+          "iso2": "TJ",
+          "iso3": "tjk"
+        },
+        {
+          "nom": "Turkménistan",
+          "iso2": "TM",
+          "iso3": "tkm"
+        }
+      ],
+      "couleur": "#4a3aa7"
+    },
+    {
+      "nom": "Asie du Sud",
+      "pays": [
+        {
+          "nom": "Afghanistan",
+          "iso2": "AF",
+          "iso3": "afg"
+        },
+        {
+          "nom": "Bangladesh",
+          "iso2": "BD",
+          "iso3": "bgd"
+        },
+        {
+          "nom": "Bhoutan",
+          "iso2": "BT",
+          "iso3": "btn"
+        },
+        {
+          "nom": "Inde",
+          "iso2": "IN",
+          "iso3": "ind"
+        },
+        {
+          "nom": "Maldives",
+          "iso2": "MV",
+          "iso3": "mdv"
+        },
+        {
+          "nom": "Népal",
+          "iso2": "NP",
+          "iso3": "npl"
+        },
+        {
+          "nom": "Pakistan",
+          "iso2": "PK",
+          "iso3": "pak"
+        },
+        {
+          "nom": "Sri Lanka",
+          "iso2": "LK",
+          "iso3": "lka"
+        }
+      ],
+      "couleur": "#008300"
+    },
+    {
+      "nom": "Asie du Sud-Est",
+      "pays": [
+        {
+          "nom": "Brunei",
+          "iso2": "BN",
+          "iso3": "brn"
+        },
+        {
+          "nom": "Cambodge",
+          "iso2": "KH",
+          "iso3": "khm"
+        },
+        {
+          "nom": "Indonésie",
+          "iso2": "ID",
+          "iso3": "idn"
+        },
+        {
+          "nom": "Laos",
+          "iso2": "LA",
+          "iso3": "lao"
+        },
+        {
+          "nom": "Malaisie",
+          "iso2": "MY",
+          "iso3": "mys"
+        },
+        {
+          "nom": "Myanmar",
+          "iso2": "MM",
+          "iso3": "mmr"
+        },
+        {
+          "nom": "Philippines",
+          "iso2": "PH",
+          "iso3": "phl"
+        },
+        {
+          "nom": "Singapour",
+          "iso2": "SG",
+          "iso3": "sgp"
+        },
+        {
+          "nom": "Thaïlande",
+          "iso2": "TH",
+          "iso3": "tha"
+        },
+        {
+          "nom": "Timor-Oriental",
+          "iso2": "TL",
+          "iso3": "tls"
+        },
+        {
+          "nom": "Viêt Nam",
+          "iso2": "VN",
+          "iso3": "vnm"
+        }
+      ],
+      "couleur": "#e87ba4"
+    },
+    {
+      "nom": "Asie de l'Est",
+      "pays": [
+        {
+          "nom": "Chine",
+          "iso2": "CN",
+          "iso3": "chn"
+        },
+        {
+          "nom": "Corée du Nord",
+          "iso2": "KP",
+          "iso3": "prk"
+        },
+        {
+          "nom": "Corée du Sud",
+          "iso2": "KR",
+          "iso3": "kor"
+        },
+        {
+          "nom": "Japon",
+          "iso2": "JP",
+          "iso3": "jpn"
+        },
+        {
+          "nom": "Mongolie",
+          "iso2": "MN",
+          "iso3": "mng"
+        },
+        {
+          "nom": "Taïwan",
+          "iso2": "TW",
+          "iso3": "twn"
+        }
+      ],
+      "couleur": "#2a78d6"
+    },
+    {
+      "nom": "Moyen-Orient",
+      "pays": [
+        {
+          "nom": "Arabie saoudite",
+          "iso2": "SA",
+          "iso3": "sau"
+        },
+        {
+          "nom": "Bahreïn",
+          "iso2": "BH",
+          "iso3": "bhr"
+        },
+        {
+          "nom": "Émirats arabes unis",
+          "iso2": "AE",
+          "iso3": "are"
+        },
+        {
+          "nom": "Irak",
+          "iso2": "IQ",
+          "iso3": "irq"
+        },
+        {
+          "nom": "Iran",
+          "iso2": "IR",
+          "iso3": "irn"
+        },
+        {
+          "nom": "Israël",
+          "iso2": "IL",
+          "iso3": "isr"
+        },
+        {
+          "nom": "Jordanie",
+          "iso2": "JO",
+          "iso3": "jor"
+        },
+        {
+          "nom": "Koweït",
+          "iso2": "KW",
+          "iso3": "kwt"
+        },
+        {
+          "nom": "Liban",
+          "iso2": "LB",
+          "iso3": "lbn"
+        },
+        {
+          "nom": "Oman",
+          "iso2": "OM",
+          "iso3": "omn"
+        },
+        {
+          "nom": "Palestine",
+          "iso2": "PS",
+          "iso3": "pse"
+        },
+        {
+          "nom": "Qatar",
+          "iso2": "QA",
+          "iso3": "qat"
+        },
+        {
+          "nom": "Syrie",
+          "iso2": "SY",
+          "iso3": "syr"
+        },
+        {
+          "nom": "Yémen",
+          "iso2": "YE",
+          "iso3": "yem"
+        }
+      ],
+      "couleur": "#eda100"
+    }
+  ]
+}

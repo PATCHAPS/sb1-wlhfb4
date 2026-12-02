@@ -1,0 +1,11 @@
+<!-- GABARIT FIGÉ · Bloc « Forces et failles » de la page publique · série Les Forces et les Failles
+     Modèle : fiche Ukraine. Version 1 du 30 novembre 2026. Ne pas modifier sans décision de l'auteur.
+     Classes : toutes au socle graphique (socle-ff.css), aucune règle ajoutée.
+     Jetons : {N_FORCES} {N_FAILLES} en toutes lettres (« Quatre »), {CARTES_FORCES} {CARTES_FAILLES},
+     {NUM} sur deux chiffres, {TAG} type d'atout, {DOTS} ●●●●●, {HORIZON}, {ICONE} pictogramme du pilier parent,
+     {TITRE}, {TEXTE} avec ses appels de source, {RENVOI} vide ou lien vers une autre fiche de la région. -->
+<!--SECTION--><section class="section" id="forces-failles"><div class="section-head"><div><div class="section-label">Forces et failles</div><h2>Ce qui tient, ce qui cède</h2></div></div><div class="balance"><div class="balance-col"><div class="balance-title good">{N_FORCES} forces</div>{CARTES_FORCES}</div><div class="balance-col"><div class="balance-title bad">{N_FAILLES} failles</div>{CARTES_FAILLES}</div></div></section><!--/SECTION-->
+<!--FORCE--><div class="item"><div class="item-num">FORCE {NUM} · {TAG}</div><h3>{ICONE}{TITRE}</h3><p>{TEXTE}</p>{RENVOI}</div><!--/FORCE-->
+<!--FAILLE--><div class="item"><div class="item-num">FAILLE {NUM} · <span class="dots">{DOTS}</span> · {HORIZON}</div><h3>{ICONE}{TITRE}</h3><p>{TEXTE}</p>{RENVOI}</div><!--/FAILLE-->
+<!--ICONE--><svg class="pil-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="{PATH}"/></svg><!--/ICONE-->
+<!--RENVOI--><p><a href="{HREF}">{LIBELLE}</a></p><!--/RENVOI-->

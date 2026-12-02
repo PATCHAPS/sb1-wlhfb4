@@ -1,0 +1,8 @@
+# Chiffres pivots du gabarit canonique Niger : chacun doit figurer mot pour mot dans les deux volets. Copier en ner-pivots.txt dans le dossier de travail de derive-public.py.
+1,950 kilomètres
+400 millions de dollars
+46 MW
+1,800 tonnes
+30,1 %
+23,9 %
+984,366
